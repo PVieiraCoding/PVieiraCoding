@@ -11,11 +11,20 @@
 <br>
 <br>
 Glad to see you here!<br><br>  
-I´m a freelancer developer, dedicated to turning ideas into innovative solutions!
+IT Professional with 23+ years of experience in:
 
-As a IT Tech and a freelancer developer with a passion for creating beautiful, functional, and user-centered digital experiences.
+- Systems Administration
+- Network Management
+- Technical Support
+- Web Development
+- Cybersecurity
 
- [Challenge me](mailto:pvieiracoding@gmail.com)  😎  
+Focused on solving real-world problems through technology, combining infrastructure, development and user support.
+
+[Challenge me](mailto:pvieiracoding@gmail.com)  😎 
+
+## Languages and Tools
+ 
 <br/>   
 ## Languages and Tools  
 <div align="center">  
